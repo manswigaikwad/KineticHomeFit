@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <!-- ScrollView to make the layout scrollable -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:layout_marginTop="16dp">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center">
+
+            <!-- Title -->
+            <TextView
+                android:id="@+id/textViewTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Workout Plans"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="16dp"
+                android:layout_gravity="center" />
+
+            <!-- Button to open workout plans -->
+            <Button
+                android:id="@+id/btnViewWorkoutPlans"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="View Workout Plans"
+                android:layout_marginTop="16dp"
+                android:layout_gravity="center"
+                android:backgroundTint="@android:color/holo_blue_light" />
+
+            <!-- New Workout Session Button -->
+            <Button
+                android:id="@+id/buttonWorkout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Workout Session"
+                android:layout_marginTop="20dp"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                android:backgroundTint="@android:color/holo_green_light" />
+
+            <!-- Workout Plan Buttons -->
+            <Button
+                android:id="@+id/btnDay4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Day 4 - Core Workout"
+                android:layout_marginTop="16dp"
+                android:backgroundTint="@android:color/holo_orange_light" />
+
+            <Button
+                android:id="@+id/btnDay5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Day 5 - Cardio Workout"
+                android:backgroundTint="@android:color/holo_blue_light" />
+
+            <Button
+                android:id="@+id/btnDay6"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Day 6 - Upper Body"
+                android:backgroundTint="@android:color/holo_green_light" />
+
+            <Button
+                android:id="@+id/btnDay7"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Day 7 - Full Body Stretch"
+                android:backgroundTint="@android:color/holo_purple" />
+
+            <!-- Day 4 Content -->
+            <TextView
+                android:id="@+id/tvDay4Description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Workout: Plank\nDuration: 45 seconds"
+                android:visibility="gone"
+                android:padding="8dp" />
+
+            <TextView
+                android:id="@+id/tvDay4Benefit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Benefit: Builds core strength."
+                android:visibility="gone"
+                android:padding="8dp" />
+
+            <ImageView
+                android:id="@+id/ivDay4Image"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/plank"
+                android:visibility="gone"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Day 5 Content -->
+            <TextView
+                android:id="@+id/tvDay5Description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Workout: Mountain Climbers\nDuration: 1 minute"
+                android:visibility="gone"
+                android:padding="8dp" />
+
+            <TextView
+                android:id="@+id/tvDay5Benefit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Benefit: Boosts heart rate."
+                android:visibility="gone"
+                android:padding="8dp" />
+
+            <ImageView
+                android:id="@+id/ivDay5Image"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/mountain_climbers"
+                android:visibility="gone"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Day 6 Content -->
+            <TextView
+                android:id="@+id/tvDay6Description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Workout: Triceps Dips\nDuration: 3 sets of 15 reps"
+                android:visibility="gone"
+                android:padding="8dp" />
+
+            <TextView
+                android:id="@+id/tvDay6Benefit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Benefit: Tones arms."
+                android:visibility="gone"
+                android:padding="8dp" />
+
+            <ImageView
+                android:id="@+id/ivDay6Image"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/triceps_dips"
+                android:visibility="gone"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Day 7 Content -->
+            <TextView
+                android:id="@+id/tvDay7Description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Workout: Stretching\nDuration: 10 minutes"
+                android:visibility="gone"
+                android:padding="8dp" />
+
+            <TextView
+                android:id="@+id/tvDay7Benefit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Benefit: Enhances flexibility."
+                android:visibility="gone"
+                android:padding="8dp" />
+
+            <ImageView
+                android:id="@+id/ivDay7Image"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/stretching"
+                android:visibility="gone"
+                android:layout_marginBottom="16dp" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

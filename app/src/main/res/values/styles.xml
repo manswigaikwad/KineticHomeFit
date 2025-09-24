@@ -1,0 +1,6 @@
+<resources>
+    <style name="CircularImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">100%</item> <!-- This makes it a circle -->
+    </style>
+</resources>

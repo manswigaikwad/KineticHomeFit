@@ -1,0 +1,43 @@
+<resources>
+    <!-- Primary App Colors -->
+    <color name="colorPrimary">#3F51B5</color> <!-- Indigo -->
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#FF4081</color> <!-- Pink Accent -->
+    <color name="faint_background">#F3E5F5</color> <!-- Light Purple -->
+
+    <!-- Background Colors -->
+    <color name="backgroundLight">#F5F5F5</color>
+    <color name="backgroundDark">#212121</color>
+
+    <!-- Text Colors -->
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+    <color name="textOnPrimary">#FFFFFF</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Button Colors -->
+    <color name="buttonColor">#3F51B5</color>
+    <color name="buttonTextColor">#FFFFFF</color>
+
+    <!-- EditText Border/Stroke Colors -->
+    <color name="editTextBorder">#CCCCCC</color>
+    <color name="editTextFocusedBorder">#3F51B5</color>
+
+    <!-- Rename duplicate color -->
+    <color name="faint_background_overlay">#80FFFFFF</color>
+
+    <!-- Progress Tracker Colors -->
+    <color name="progressBarColor">#4CAF50</color> <!-- Green -->
+    <color name="progressBackground">#E0E0E0</color>
+
+    <!-- Splash Screen Background -->
+    <color name="splashBackground">#3F51B5</color>
+
+    <!-- Daily Tips Background -->
+    <color name="tipBackground">#FFEB3B</color> <!-- Yellow -->
+    <color name="tipText">#000000</color>
+
+    <!-- Transparent/Overlay -->
+    <color name="transparentBlack">#80000000</color>
+    <color name="semiTransparentWhite">#B3FFFFFF</color>
+</resources>
